@@ -1,0 +1,25 @@
+[
+  {
+    "url": "https://github.com/frappe/frappe",
+    "branch": "version-16"
+  },
+  {
+    "url": "https://github.com/frappe/erpnext",
+    "branch": "version-16",
+    "commit": "a32b1c8d9e0f1a2b3c4d5e6f7a8b9c0d1e2f3a4b"
+  },
+  {
+    "name": "hrms",
+    "local_path": "apps/hrms",
+    "commit": "17f332bd2d9add38c181c313285040d5403d9838"
+  },
+  {
+    "name": "wafierp_theme",
+    "local_path": "apps/wafierp_theme",
+    "commit": "a0e671557d6fa2d7d4a32ece8c4fb20cec825099"
+  },
+  {
+    "name": "bizpata",
+    "local_path": "apps/bizpata"
+  }
+]
